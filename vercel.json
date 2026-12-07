@@ -386,6 +386,16 @@
       "permanent": true
     },
     {
+      "source": "/helpie_faq_category/:path*",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/eclient-portal",
+      "destination": "/client-portal",
+      "permanent": true
+    },
+    {
       "source": "/helpie_faq_page",
       "destination": "/faq",
       "permanent": true
