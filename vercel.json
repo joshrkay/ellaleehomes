@@ -32,22 +32,22 @@
       "permanent": true
     },
     {
-      "source": "/process{/}?",
+      "source": "/process",
       "destination": "/build-your-home",
       "permanent": true
     },
     {
-      "source": "/projects{/}?",
+      "source": "/projects",
       "destination": "/previous-projects",
       "permanent": true
     },
     {
-      "source": "/sell{/}?",
+      "source": "/sell",
       "destination": "/sell-your-home",
       "permanent": true
     },
     {
-      "source": "/investors{/}?",
+      "source": "/investors",
       "destination": "/developers",
       "permanent": true
     },
@@ -76,237 +76,237 @@
       "permanent": true
     },
     {
-      "source": "/homes/68th-camelback{/}?",
+      "source": "/homes/68th-camelback",
       "destination": "/homes/68th",
       "permanent": true
     },
     {
-      "source": "/homes/earll-drive{/}?",
+      "source": "/homes/earll-drive",
       "destination": "/homes/earll",
       "permanent": true
     },
     {
-      "source": "/homes/mitchell-home{/}?",
+      "source": "/homes/mitchell-home",
       "destination": "/homes/mitchell",
       "permanent": true
     },
     {
-      "source": "/homes/desert-oasis{/}?",
+      "source": "/homes/desert-oasis",
       "destination": "/homes/apache",
       "permanent": true
     },
     {
-      "source": "/homes/desert-contemporary-ii{/}?",
+      "source": "/homes/desert-contemporary-ii",
       "destination": "/homes/dc2",
       "permanent": true
     },
     {
-      "source": "/homes/hazelwood-estate{/}?",
+      "source": "/homes/hazelwood-estate",
       "destination": "/homes/hazelwood-1",
       "permanent": true
     },
     {
-      "source": "/homes/oak-street{/}?",
+      "source": "/homes/oak-street",
       "destination": "/homes/hazelwood-1",
       "permanent": true
     },
     {
-      "source": "/homes/silverleaf-retreat{/}?",
+      "source": "/homes/silverleaf-retreat",
       "destination": "/homes/41st",
       "permanent": true
     },
     {
-      "source": "/homes/arcadia-crest{/}?",
+      "source": "/homes/arcadia-crest",
       "destination": "/homes/dc2",
       "permanent": true
     },
     {
-      "source": "/homes/paradise-ridge{/}?",
+      "source": "/homes/paradise-ridge",
       "destination": "/homes/68th-2",
       "permanent": true
     },
     {
-      "source": "/homes/sierra-vista-modern{/}?",
+      "source": "/homes/sierra-vista-modern",
       "destination": "/homes/earll",
       "permanent": true
     },
     {
-      "source": "/homes/oakwood-contemporary{/}?",
+      "source": "/homes/oakwood-contemporary",
       "destination": "/homes/charter-oak",
       "permanent": true
     },
     {
-      "source": "/homes/hawthorne-residence{/}?",
+      "source": "/homes/hawthorne-residence",
       "destination": "/homes/via-estrella",
       "permanent": true
     },
     {
-      "source": "/homes/canyon-edge-estate{/}?",
+      "source": "/homes/canyon-edge-estate",
       "destination": "/homes/5th-st",
       "permanent": true
     },
     {
-      "source": "/homes/scottsdale-summit{/}?",
+      "source": "/homes/scottsdale-summit",
       "destination": "/homes/dc1",
       "permanent": true
     },
     {
-      "source": "/homes/4th-street{/}?",
+      "source": "/homes/4th-street",
       "destination": "/homes/4th-st",
       "permanent": true
     },
     {
-      "source": "/homes/camelback-vista{/}?",
+      "source": "/homes/camelback-vista",
       "destination": "/homes/via-estrella",
       "permanent": true
     },
     {
-      "source": "/homes/camino{/}?",
+      "source": "/homes/camino",
       "destination": "/homes/mitchell",
       "permanent": true
     },
     {
-      "source": "/homes/moody{/}?",
+      "source": "/homes/moody",
       "destination": "/homes/hazelwood-1",
       "permanent": true
     },
     {
-      "source": "/homes/glenrosa-arcadia{/}?",
+      "source": "/homes/glenrosa-arcadia",
       "destination": "/homes/glenrosa",
       "permanent": true
     },
     {
-      "source": "/homes/desert-cove{/}?",
+      "source": "/homes/desert-cove",
       "destination": "/homes/camino-sin-nombre",
       "permanent": true
     },
     {
-      "source": "/mitchell{/}?",
+      "source": "/mitchell",
       "destination": "/homes/mitchell",
       "permanent": true
     },
     {
-      "source": "/hazelwood-1{/}?",
+      "source": "/hazelwood-1",
       "destination": "/homes/hazelwood-1",
       "permanent": true
     },
     {
-      "source": "/hazelwood-2{/}?",
+      "source": "/hazelwood-2",
       "destination": "/homes/hazelwood-2",
       "permanent": true
     },
     {
-      "source": "/apache{/}?",
+      "source": "/apache",
       "destination": "/homes/apache",
       "permanent": true
     },
     {
-      "source": "/68th{/}?",
+      "source": "/68th",
       "destination": "/homes/68th",
       "permanent": true
     },
     {
-      "source": "/68th-2{/}?",
+      "source": "/68th-2",
       "destination": "/homes/68th-2",
       "permanent": true
     },
     {
-      "source": "/41st{/}?",
+      "source": "/41st",
       "destination": "/homes/41st",
       "permanent": true
     },
     {
-      "source": "/5th-st{/}?",
+      "source": "/5th-st",
       "destination": "/homes/5th-st",
       "permanent": true
     },
     {
-      "source": "/4th-st{/}?",
+      "source": "/4th-st",
       "destination": "/homes/4th-st",
       "permanent": true
     },
     {
-      "source": "/2nd-st{/}?",
+      "source": "/2nd-st",
       "destination": "/homes/2nd-st",
       "permanent": true
     },
     {
-      "source": "/via-estrella{/}?",
+      "source": "/via-estrella",
       "destination": "/homes/via-estrella",
       "permanent": true
     },
     {
-      "source": "/dc2{/}?",
+      "source": "/dc2",
       "destination": "/homes/dc2",
       "permanent": true
     },
     {
-      "source": "/dc1{/}?",
+      "source": "/dc1",
       "destination": "/homes/dc1",
       "permanent": true
     },
     {
-      "source": "/earll{/}?",
+      "source": "/earll",
       "destination": "/homes/earll",
       "permanent": true
     },
     {
-      "source": "/coolidge{/}?",
+      "source": "/coolidge",
       "destination": "/homes/coolidge",
       "permanent": true
     },
     {
-      "source": "/larkspur{/}?",
+      "source": "/larkspur",
       "destination": "/homes/larkspur",
       "permanent": true
     },
     {
-      "source": "/previous-projects/charter-oak{/}?",
+      "source": "/previous-projects/charter-oak",
       "destination": "/homes/charter-oak",
       "permanent": true
     },
     {
-      "source": "/previous-projects/apache-4200-sq-ft{/}?",
+      "source": "/previous-projects/apache-4200-sq-ft",
       "destination": "/homes/apache",
       "permanent": true
     },
     {
-      "source": "/previous-projects/5th-street{/}?",
+      "source": "/previous-projects/5th-street",
       "destination": "/homes/5th-st",
       "permanent": true
     },
     {
-      "source": "/previous-projects/4th-street{/}?",
+      "source": "/previous-projects/4th-street",
       "destination": "/homes/4th-st",
       "permanent": true
     },
     {
-      "source": "/previous-projects/hazelwood-1-5578-sq-ft{/}?",
+      "source": "/previous-projects/hazelwood-1-5578-sq-ft",
       "destination": "/homes/hazelwood-1",
       "permanent": true
     },
     {
-      "source": "/previous-projects/41st-street-4606-sq-ft{/}?",
+      "source": "/previous-projects/41st-street-4606-sq-ft",
       "destination": "/homes/41st",
       "permanent": true
     },
     {
-      "source": "/previous-projects/68th-6871-sq-ft{/}?",
+      "source": "/previous-projects/68th-6871-sq-ft",
       "destination": "/homes/68th",
       "permanent": true
     },
     {
-      "source": "/previous-projects/hazelwood-2-5578-sq-ft{/}?",
+      "source": "/previous-projects/hazelwood-2-5578-sq-ft",
       "destination": "/homes/hazelwood-2",
       "permanent": true
     },
     {
-      "source": "/previous-projects/mitchell-3957-sq-ft{/}?",
+      "source": "/previous-projects/mitchell-3957-sq-ft",
       "destination": "/homes/mitchell",
       "permanent": true
     },
     {
-      "source": "/previous-projects/2nd-street{/}?",
+      "source": "/previous-projects/2nd-street",
       "destination": "/homes/2nd-st",
       "permanent": true
     },
@@ -316,62 +316,62 @@
       "permanent": true
     },
     {
-      "source": "/previous-projects/:slug{/}?",
+      "source": "/previous-projects/:slug",
       "destination": "/homes/:slug",
       "permanent": true
     },
     {
-      "source": "/projects-portfolio{/}?",
+      "source": "/projects-portfolio",
       "destination": "/previous-projects",
       "permanent": true
     },
     {
-      "source": "/past-projects{/}?",
+      "source": "/past-projects",
       "destination": "/previous-projects",
       "permanent": true
     },
     {
-      "source": "/arcadia-az{/}?",
+      "source": "/arcadia-az",
       "destination": "/previous-projects",
       "permanent": true
     },
     {
-      "source": "/Arcadia-az{/}?",
+      "source": "/Arcadia-az",
       "destination": "/previous-projects",
       "permanent": true
     },
     {
-      "source": "/contact-us{/}?",
+      "source": "/contact-us",
       "destination": "/contact",
       "permanent": true
     },
     {
-      "source": "/testimonials{/}?",
+      "source": "/testimonials",
       "destination": "/why-us",
       "permanent": true
     },
     {
-      "source": "/terms-of-service{/}?",
+      "source": "/terms-of-service",
       "destination": "/terms",
       "permanent": true
     },
     {
-      "source": "/homeowners{/}?",
+      "source": "/homeowners",
       "destination": "/homeowner-resources",
       "permanent": true
     },
     {
-      "source": "/blogs{/}?",
+      "source": "/blogs",
       "destination": "/stories",
       "permanent": true
     },
     {
-      "source": "/build-as-investment{/}?",
+      "source": "/build-as-investment",
       "destination": "/is-custom-home-building-a-good-investment",
       "permanent": true
     },
     {
-      "source": "/all_helpie_faq_page{/}?",
+      "source": "/all_helpie_faq_page",
       "destination": "/faq",
       "permanent": true
     },
@@ -391,22 +391,22 @@
       "permanent": true
     },
     {
-      "source": "/eclient-portal{/}?",
+      "source": "/eclient-portal",
       "destination": "/client-portal",
       "permanent": true
     },
     {
-      "source": "/helpie_faq_page{/}?",
+      "source": "/helpie_faq_page",
       "destination": "/faq",
       "permanent": true
     },
     {
-      "source": "/privacy-policy{/}?",
+      "source": "/privacy-policy",
       "destination": "/privacy",
       "permanent": true
     },
     {
-      "source": "/paradise-valley-az{/}?",
+      "source": "/paradise-valley-az",
       "destination": "/previous-projects",
       "permanent": true
     }

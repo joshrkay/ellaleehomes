@@ -341,8 +341,7 @@ function checkAliasRedirects() {
   const shell = fs.readFileSync(path.join(srcDir, 'project.html'), 'utf8');
   const block = /const SLUG_ALIASES = \{([\s\S]*?)\n\};/.exec(shell);
   const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
-  // Sources may end in {/}? so the old trailing-slash URL redirects in one hop; compare without it.
-  const redirected = new Map(vercel.redirects.map((r) => [r.source.replace(/\{\/\}\?$/, ''), r.destination]));
+  const redirected = new Map(vercel.redirects.map((r) => [r.source, r.destination]));
   let bad = 0;
   for (const m of block ? block[1].matchAll(/"([^"]+)":\s*"([^"]+)"/g) : []) {
     if (redirected.get(`/homes/${m[1]}`) !== `/homes/${m[2]}`) {
