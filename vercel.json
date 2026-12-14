@@ -409,6 +409,21 @@
       "source": "/paradise-valley-az",
       "destination": "/previous-projects",
       "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:path*",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/no-access",
+      "destination": "/client-portal",
+      "permanent": true
     }
   ],
   "headers": [
