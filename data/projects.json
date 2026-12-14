@@ -12,7 +12,7 @@
     "valueLabel": "$7,035,000",
     "sqft": 4833,
     "beds": 5,
-    "baths": 5.2,
+    "baths": 6,
     "builder": null,
     "style": "farmhouse",
     "band": "mid",
@@ -108,7 +108,7 @@
     ],
     "amenities": [
       ["5 Bedrooms", "Private suites with thoughtful storage"],
-      ["5.2 Bathrooms", "Designer fixtures and finishes"],
+      ["5 Full and 2 Half Bathrooms", "Designer fixtures and finishes"],
       ["4833 sq ft", "Total area per published plan"],
       ["Scottsdale", "Arizona custom build"],
       ["Indoor–outdoor living", "Connected main living spaces"]
