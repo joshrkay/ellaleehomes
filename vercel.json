@@ -424,6 +424,71 @@
       "source": "/no-access",
       "destination": "/client-portal",
       "permanent": true
+    },
+    {
+      "source": "/glenrosa",
+      "destination": "/homes/glenrosa",
+      "permanent": true
+    },
+    {
+      "source": "/charter-oak",
+      "destination": "/homes/charter-oak",
+      "permanent": true
+    },
+    {
+      "source": "/cudia",
+      "destination": "/homes/cudia",
+      "permanent": true
+    },
+    {
+      "source": "/camino-sin-nombre",
+      "destination": "/homes/camino-sin-nombre",
+      "permanent": true
+    },
+    {
+      "source": "/5th-st-2",
+      "destination": "/homes/5th-st-2",
+      "permanent": true
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/our-story",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/our-story",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/previous-projects",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/previous-projects",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
