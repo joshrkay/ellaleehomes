@@ -489,6 +489,26 @@
       "source": "/home",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/project",
+      "destination": "/previous-projects",
+      "permanent": true
+    },
+    {
+      "source": "/project.html",
+      "destination": "/previous-projects",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/stories",
+      "permanent": true
+    },
+    {
+      "source": "/ha-nav-content/:path*",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
